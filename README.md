@@ -34,7 +34,7 @@ ZKTeco biometric attendance with guardian SMS within seconds of a scan, exams an
 
 Device-lifecycle platform for a European medical-device manufacturer (team lead of 4 engineers, top contributor): automated warranty-renewal pipelines (QStash cron), AI support-inbox triage (IMAP + OpenAI), a RAG support chatbot (Upstash Vector, BGE-M3 embeddings, cross-encoder reranking), and a Shopify → platform event broker (Firebase Functions, Cloud Tasks), HMAC-verified, idempotent, and auto-retried.
 
-**Full-Stack Developer (Contract) · Simplifai Inc** · Jan 2026 - present · Remote (Canada)
+**AI & Software Engineer (Contract) · Simplifai Inc** · Jan 2026 - present · Remote (Canada)
 
 Document-AI platform converting scanned utility-bill PDFs into validated Excel rows: a geometric anchor engine, a two-model consensus pipeline whose per-field disagreement drives confidence, and confidence routing that auto-accepts above 0.85 and queues the rest for review. Top contributor. Also the production-hardening pass on a mobile language-learning app: per-user rate limiting, server-side key custody, Sentry, CI, accessibility, and RTL typography.
 
@@ -51,7 +51,7 @@ Solo-built and operate a school platform for 1,000+ students: 2,000-3,000 biomet
 ## 🛠️ Stack
 
 - **Frontend:** React 18/19 · Next.js (App Router) · Redux Toolkit / RTK Query · TanStack Query · Tailwind CSS · MUI · shadcn/ui
-- **Backend:** Node.js · Express · REST & GraphQL · Socket.io · cron & queue pipelines (QStash, Cloud Tasks) · JWT/OAuth 2.0 · RBAC
+- **Backend:** Node.js · Express · Python (FastAPI) · REST & GraphQL · Socket.io · cron & queue pipelines (QStash, Cloud Tasks) · JWT/OAuth 2.0 · RBAC
 - **AI/LLM:** OpenAI & Gemini APIs · RAG (vector search, embeddings, reranking) · structured outputs · SSE streaming · multi-model consensus (OpenRouter) · PDF/OCR extraction
 - **AI-assisted development:** Claude Code (skills, subagents, MCP, parallel git worktrees) · Cursor · Codex
 - **Databases:** MongoDB (Mongoose) · PostgreSQL · MySQL (Prisma) · Firestore
