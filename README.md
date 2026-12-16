@@ -32,11 +32,11 @@ ZKTeco biometric attendance with guardian SMS within seconds of a scan, exams an
 
 **Full-Stack Developer · AlgoSoft Technologies** · Sep 2025 - present
 
-Device-lifecycle platform for a European medical-device manufacturer (team lead of 4 engineers, top contributor): automated warranty-renewal pipelines (QStash cron), AI support-inbox triage (IMAP + OpenAI), a RAG support chatbot (Upstash Vector, BGE-M3 embeddings, cross-encoder reranking), and a Shopify → platform event broker (Firebase Functions, Cloud Tasks), HMAC-verified, idempotent, and auto-retried.
+Device-lifecycle platform for a European medical-device manufacturer (team lead of 4 engineers, top contributor): automated warranty-renewal pipelines (QStash cron), AI support-inbox triage (IMAP + OpenAI), a RAG support chatbot (Upstash Vector, BGE-M3 embeddings, cross-encoder reranking), and a Shopify → platform event broker (Firebase Functions, Cloud Tasks), HMAC-verified, idempotent, and auto-retried. Recently: an in-house e-signature service, switchable with DocuSign (SHA-256-fingerprinted frozen PDFs, signing links stored only hashed and AES-256-GCM-encrypted, EN/DE signing certificates), and an in-browser .xlsx editor with no spreadsheet library (its own ZIP layer on Compression Streams, a formula engine).
 
 **AI & Software Engineer (Contract) · Simplifai Inc** · Jan 2026 - present · Remote (Canada)
 
-Document-AI platform converting scanned utility-bill PDFs into validated Excel rows: a geometric anchor engine, a two-model consensus pipeline whose per-field disagreement drives confidence, and confidence routing that auto-accepts above 0.85 and queues the rest for review. Top contributor. Also the production-hardening pass on a mobile language-learning app: per-user rate limiting, server-side key custody, Sentry, CI, accessibility, and RTL typography.
+Document-AI platform converting scanned utility-bill PDFs into validated Excel rows: a geometric anchor engine, a two-model consensus pipeline whose per-field disagreement drives confidence, and confidence routing that auto-accepts above 0.85 and queues the rest for review. Top contributor. Also top contributor on two more products: a pre-release mobile language-learning app (RevenueCat subscriptions with plan limits enforced on the server, per-user LLM rate limits, voice-session cost tracking, accessibility and RTL typography) and a retail catalogue platform now in staging (deployment, AES-GCM-encrypted backups tested by restore drills, staff login with authenticator-app MFA).
 
 **Frontend React Developer · Affpilot** · Oct 2023 - Sep 2025
 
@@ -55,7 +55,7 @@ Solo-built and operate a school platform for 1,000+ students: 2,000-3,000 biomet
 - **AI/LLM:** OpenAI & Gemini APIs · RAG (vector search, embeddings, reranking) · structured outputs · SSE streaming · multi-model consensus (OpenRouter) · PDF/OCR extraction
 - **AI-assisted development:** Claude Code (skills, subagents, MCP, parallel git worktrees) · Cursor · Codex
 - **Databases:** MongoDB (Mongoose) · PostgreSQL · MySQL (Prisma) · Firestore
-- **Cloud & Ops:** Vercel · DigitalOcean (VPS, PM2) · Firebase/GCP Functions · Google Cloud Vision · GitHub Actions CI · Sentry
+- **Cloud & Ops:** Vercel · DigitalOcean (VPS, PM2) · Docker · Nginx · Firebase/GCP Functions · Google Cloud Vision · GitHub Actions CI · Sentry
 - **Testing:** Vitest · Jest · React Testing Library
 
 ---
